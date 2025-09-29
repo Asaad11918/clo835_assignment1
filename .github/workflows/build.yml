@@ -34,6 +34,7 @@ jobs:
           docker build -t webapp:latest .
           docker tag webapp:latest ${WEB_URI}:latest
           docker push ${WEB_URI}:latest
+      
       - name: Build & push mysql
         run: |
           MYSQL_URI=${{ secrets.ECR_MYSQL_URI }}
